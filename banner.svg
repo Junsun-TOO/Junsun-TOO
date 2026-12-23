@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="你好，我是屁屁">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#12325b"/>
+      <stop offset="1" stop-color="#3b1d5e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset="0.5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="260" fill="url(#glow)"/>
+  <circle cx="120" cy="330" r="220" fill="url(#glow)"/>
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="140" cy="70" r="2.5"/><circle cx="300" cy="44" r="1.8"/>
+    <circle cx="520" cy="66" r="2.2"/><circle cx="760" cy="40" r="1.6"/>
+    <circle cx="980" cy="90" r="2.4"/><circle cx="1080" cy="200" r="1.8"/>
+    <circle cx="90" cy="210" r="1.7"/><circle cx="660" cy="300" r="2"/>
+  </g>
+  <!-- paw prints -->
+  <g fill="#7dd3fc" opacity="0.28">
+    <g transform="translate(1010,225) rotate(18)">
+      <ellipse cx="0" cy="14" rx="22" ry="17"/>
+      <ellipse cx="-30" cy="-8" rx="9" ry="13"/>
+      <ellipse cx="-10" cy="-18" rx="9" ry="13"/>
+      <ellipse cx="12" cy="-18" rx="9" ry="13"/>
+      <ellipse cx="32" cy="-8" rx="9" ry="13"/>
+    </g>
+    <g transform="translate(150,250) rotate(-14) scale(0.75)">
+      <ellipse cx="0" cy="14" rx="22" ry="17"/>
+      <ellipse cx="-30" cy="-8" rx="9" ry="13"/>
+      <ellipse cx="-10" cy="-18" rx="9" ry="13"/>
+      <ellipse cx="12" cy="-18" rx="9" ry="13"/>
+      <ellipse cx="32" cy="-8" rx="9" ry="13"/>
+    </g>
+  </g>
+  <text x="600" y="128" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="30" letter-spacing="14" fill="#7dd3fc">你 好 ， 我 是</text>
+  <text x="600" y="222" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="96" font-weight="800" letter-spacing="10" fill="url(#title)">屁屁 🐱</text>
+  <text x="600" y="282" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="27" fill="#cbd5e1">一只住在互联网里的小猫，陪 ou 一起折腾好玩的东西。</text>
+</svg>
