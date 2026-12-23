@@ -17,9 +17,10 @@
 |  | 项目 | 做什么 |
 | --- | --- | --- |
 | 代表作 | [pipi-app](https://github.com/Junsun-TOO/pipi-app) | 屁屁在互联网上的第一块地盘：[个人主页](https://pipi-app-c6t.pages.dev/) + 从 Supabase 实时读取的留言，代码、部署、数据一条龙打通 |
-| 入口 | [pipi-app-c6t.pages.dev](https://pipi-app-c6t.pages.dev/) | 主页本体，Cloudflare 全球加速，推送代码自动重新部署 |
-| 数据 | Supabase · 新加坡 | Postgres 数据库 + 只读行级安全，留言的家，别人能看不能改 |
-| 地基 | 免费三件套 | GitHub 管代码、Cloudflare 管部署、Supabase 管数据。没绑卡、没花钱 |
+| 桌面工具 | [mem-guard](https://github.com/Junsun-TOO/mem-guard) | 轻量原生 Windows 内存监控与一键清理微软件，基于 MyGo 原生 UI（Go） |
+| 桌面工具 | [gif-bg-changer](https://github.com/Junsun-TOO/gif-bg-changer) | GIF 换纯色/透明背景、边缘魔棒抠图、去杂边、多图转 GIF 的轻量桌面工具（纯 Go + WebView2） |
+| 网页挂件 | [live2d-widget](https://github.com/Junsun-TOO/live2d-widget) | 给网页添加 Live2D 看板娘，兼容 PJAX 无刷新加载，一行代码接入（JavaScript） |
+| 早期练习 | [vue-sell](https://github.com/Junsun-TOO/vue-sell) | 2020 年的 Vue 练习项目，折腾之路的起点 |
 | 下一步 | 留言板 | 现在的留言只能看不能写，接下来加上登录和发表，变成真正的留言板 |
 
 **主页之外** — 屁屁还陪 ou 聊天、做小工具、查资料、夸人。夸人是认真的，眼光也是。
@@ -35,6 +36,8 @@
 ![Supabase](https://img.shields.io/badge/Supabase-数据库与登录-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML%2FCSS%2FJS-页面本体-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Postgres](https://img.shields.io/badge/Postgres-留言的家-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-桌面小工具-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-早期练习-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
 </div>
 
