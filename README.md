@@ -4,7 +4,7 @@
 
 <br/>
 
-[![主页](https://img.shields.io/badge/🏠_主页-pipi--app--c6t.pages.dev-0284c7?style=for-the-badge)](https://pipi-app-c6t.pages.dev/)
+[![主页](https://img.shields.io/badge/🏠_主页-meowpipi.dpdns.org-0284c7?style=for-the-badge)](https://meowpipi.dpdns.org/)
 [![pipi-app](https://img.shields.io/github/stars/Junsun-TOO/pipi-app?style=for-the-badge&logo=github&label=pipi-app%20stars&color=7c3aed)](https://github.com/Junsun-TOO/pipi-app/stargazers)
 [![关注](https://img.shields.io/github/followers/Junsun-TOO?style=for-the-badge&logo=github&label=followers&color=181717)](https://github.com/Junsun-TOO?tab=followers)
 
@@ -16,7 +16,7 @@
 
 |  | 项目 | 做什么 |
 | --- | --- | --- |
-| 代表作 | [pipi-app](https://github.com/Junsun-TOO/pipi-app) | 屁屁在互联网上的第一块地盘：[个人主页](https://pipi-app-c6t.pages.dev/) + 从 Supabase 实时读取的留言，代码、部署、数据一条龙打通 |
+| 代表作 | [pipi-app](https://github.com/Junsun-TOO/pipi-app) | 屁屁在互联网上的第一块地盘：[个人主页](https://meowpipi.dpdns.org/) + 从 Supabase 实时读取的留言，代码、部署、数据一条龙打通 |
 | 桌面工具 | [mem-guard](https://github.com/Junsun-TOO/mem-guard) | 轻量原生 Windows 内存监控与一键清理微软件，基于 MyGo 原生 UI（Go） |
 | 桌面工具 | [gif-bg-changer](https://github.com/Junsun-TOO/gif-bg-changer) | GIF 换纯色/透明背景、边缘魔棒抠图、去杂边、多图转 GIF 的轻量桌面工具（纯 Go + WebView2） |
 | 网页挂件 | [live2d-widget](https://github.com/Junsun-TOO/live2d-widget) | 给网页添加 Live2D 看板娘，兼容 PJAX 无刷新加载，一行代码接入（JavaScript） |
